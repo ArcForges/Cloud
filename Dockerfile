@@ -40,7 +40,7 @@ RUN test -n "$SOURCE_REVISION" && sha256sum go.mod go.sum > /tmp/center-modules.
     -o /out/arcforges-center ./cmd/arcforges-center \
     && sha256sum --check --quiet /tmp/center-modules.sha256 && test -x /out/arcforges-center
 
-FROM mcr.microsoft.com/dotnet/runtime-deps:11.0.0-resolute-chiseled@sha256:24534e1f18024d3f8026061537fa21ba424f46cc0cdab4297c5528937b1ae960
+FROM mcr.microsoft.com/dotnet/runtime-deps:11.0.0-resolute-chiseled@sha256:afc4f04086a96c8407d912ef30d9a3c387111a362acd76e46a5c7a18702c39e4
 ARG SOURCE_REVISION=local
 LABEL org.opencontainers.image.source="https://github.com/ArcForges/Cloud" \
       org.opencontainers.image.licenses="AGPL-3.0-only" \
